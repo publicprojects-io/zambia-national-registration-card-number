@@ -1,0 +1,61 @@
+{
+  "identifier": "zambia-national-registration-card-number",
+  "crate": "zambia-national-registration-card-number",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "123456/78/1",
+      "expected": "Ok",
+      "compact": "123456781"
+    },
+    {
+      "id": "TV-2",
+      "input": "12345678",
+      "expected": "Length",
+      "compact": "12345678"
+    },
+    {
+      "id": "TV-3",
+      "input": "123456/78/4",
+      "expected": "Structure",
+      "compact": "123456784"
+    },
+    {
+      "id": "TV-4",
+      "input": "479974/11/3",
+      "expected": "Ok",
+      "compact": "479974113"
+    },
+    {
+      "id": "TV-5",
+      "input": "§23456/78/1",
+      "expected": "Characters",
+      "compact": "§23456781"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "123456/78/1",
+      "compact": "123456781"
+    },
+    {
+      "id": "CV-2",
+      "input": "123456/78/4",
+      "compact": "123456784"
+    },
+    {
+      "id": "CV-3",
+      "input": "479974/11/3",
+      "compact": "479974113"
+    }
+  ]
+}
