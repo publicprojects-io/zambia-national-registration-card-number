@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Registration Card (NRC) Number (Zambia)"
 identifier: zambia-national-registration-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Registration Card (NRC) Number |
 | Country | Zambia, ISO 3166 code `ZM` |
 | Slug | `zambia-national-registration-card-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`zambia-national-registration-card-number`](https://github.com/publicprojects-io/zambia-national-registration-card-number/tree/main/implementations/rust) (Rust) |
 

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Registration Card (NRC) Number (Zambia)"
 identifier: zambia-national-registration-card-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -129,5 +129,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `zambia-national-registration-card-number` of `generator/defs/zambia-national-registration-card-number/defs/rust.rs` in the Rust
+The reference implementation is section `zambia-national-registration-card-number` of `zambia-national-registration-card-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`zambia-national-registration-card-number`](https://github.com/publicprojects-io/zambia-national-registration-card-number/tree/main/implementations/rust).
